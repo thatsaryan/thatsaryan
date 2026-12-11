@@ -17,11 +17,9 @@
 
 ## 🚀 About Me
 
-- 🔭 Currently building **[CHARUSAT Placement SETU App](https://github.com/thatsaryan/Charusat-Placement-setu.git)** — a placement portal for my university
 - 🌱 Diving deep into **Flutter · Node.js · LangChain · Agentic AI**
 - 💡 Passionate about crafting seamless full-stack experiences and exploring the edge of AI
-- ⚡ Fun fact: I genuinely believe I'm funnier than I am
-
+  
 ---
 
 ## 🛠️ Tech Stack
