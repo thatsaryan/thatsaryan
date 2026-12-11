@@ -1,81 +1,70 @@
 <div align="center">
 
-# Hey there, I'm Aryan Maheta 👋
+# Aryan Maheta
 
-**Full Stack Developer · Flutter Enthusiast · AI Explorer**
+**Full-Stack Developer | Java · React · Node.js · Flutter**
 
-*Building things that matter, one commit at a time.*
+Building practical web and mobile applications, with a growing focus on software craftsmanship and AI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryan-maheta)
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/mahetaaryan)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanmaheta790@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=thatsaryan&style=for-the-badge&color=0e75b6)](https://github.com/thatsaryan)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryanmaheta790@gmail.com)
 
 </div>
 
 ---
 
-## 🚀 About Me
+## About Me
 
-- 🌱 Diving deep into **Flutter · Node.js · LangChain · Agentic AI**
-- 💡 Passionate about crafting seamless full-stack experiences and exploring the edge of AI
-  
----
+I'm a Computer Engineering student and full-stack developer with hands-on experience building mobile apps, web interfaces, and REST APIs. I enjoy turning real-world problems into clear, reliable software and learning from the people I work with.
 
-## 🛠️ Tech Stack
+- 🎓 B.Tech in Computer Engineering at CHARUSAT
+- 💻 Experience with Java, JavaScript, React, Node.js, Flutter, and relational databases
+- 🤖 Exploring LLM applications, retrieval-augmented generation (RAG), and LangChain
+- 🧪 Keen to grow in test-driven development, clean code, pair programming, and continuous delivery
 
-**Mobile & Frontend**
+## Technical Skills
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+**Languages:** Java · JavaScript · Dart · Python<br>
+**Frontend & Mobile:** React.js · Flutter · HTML · CSS<br>
+**Backend:** Node.js · Express.js · REST APIs<br>
+**Databases:** PostgreSQL · Firebase · Firestore<br>
+**AI:** LLM APIs · Gemini · RAG · LangChain
 
-**Languages**
+## Selected Projects
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+### [AttendX — Geofenced Attendance System](https://github.com/thatsaryan/AttendX)
 
-**Backend & APIs**
+Flutter attendance app with GPS-based campus validation, a Node.js/Express API, PostgreSQL, and JWT-based access for students and faculty. Includes live attendance updates and faculty views for monitoring activity.
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+### AI SQL Assistant
 
-**Database & Cloud**
+An AI-powered app that turns natural-language questions into PostgreSQL queries. Built with React, Node.js, Express, Gemini, and RAG-based schema retrieval, with SQL validation and conversational context.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+### [CHARUSAT Maps — Campus Navigation](https://github.com/thatsaryan/charusat-campus-map-v2)
 
-**Currently Exploring**
+Flutter campus navigation featuring GPS tracking, walking routes, and 360° panoramas, with a Rasa chatbot for user questions.
 
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+## Experience
 
----
+**Flutter Developer Intern · Ekantik Technologies**
 
-## 📌 Featured Project
+Built a cross-platform expense tracker with Flutter, Provider, and Firebase Firestore, including authentication, CRUD features, and real-time data sync.
 
-### 🎓 CHARUSAT Placement SETU
-> A full-stack placement portal designed to bridge students and recruiters at CHARUSAT University.
+**Android Developer Intern · XpertLab Pvt. Ltd.**
 
-- 📱 Built with Flutter for cross-platform mobile support
-- 🔗 Node.js + Express REST API backend
-- 🗄️ PostgreSQL database with High security & Authentications
+Developed Android UI with Java and XML, integrated Firebase Authentication, Firestore, and REST APIs, and fixed UI and application logic issues.
 
-[![Repo](https://img.shields.io/badge/View%20on%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thatsaryan/Charusat-Placement-setu.git)
+## What I'm Looking For
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![Aryan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=thatsaryan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=thatsaryan&theme=tokyonight&hide_border=true)
-
-</div>
+I'm interested in collaborative teams that value quality, ownership, thoughtful feedback, and frequent delivery. I'm especially motivated to strengthen my TDD and code-review practice while contributing across the stack. I'm also interested in using AI coding tools thoughtfully, alongside sound engineering fundamentals and careful review.
 
 ---
 
 <div align="center">
 
-*"First, solve the problem. Then, write the code."*
+![Aryan's GitHub stats](https://github-readme-stats.vercel.app/api?username=thatsaryan&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=thatsaryan&theme=tokyonight&hide_border=true)
 
 </div>
